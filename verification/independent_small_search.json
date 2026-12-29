@@ -1,0 +1,50 @@
+{
+ "k5_N10": {
+  "found": false,
+  "count": 0,
+  "example": null
+ },
+ "k5_N11": {
+  "found": true,
+  "count": 22,
+  "example": [
+   0,
+   1,
+   2,
+   4,
+   7
+  ]
+ },
+ "k6_N19": {
+  "found": false,
+  "count": 0,
+  "example": null
+ },
+ "k6_N20": {
+  "found": true,
+  "count": 40,
+  "example": [
+   0,
+   1,
+   2,
+   4,
+   7,
+   13
+  ]
+ },
+ "k4_N3": {
+  "found": false,
+  "count": 0,
+  "example": null
+ },
+ "k4_N4": {
+  "found": true,
+  "count": 1,
+  "example": [
+   0,
+   1,
+   2,
+   3
+  ]
+ }
+}

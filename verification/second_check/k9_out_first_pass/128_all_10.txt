@@ -1,0 +1,1 @@
+128 | Z2xZ2xZ2xZ2xZ8 | k=9 h=4 | exists | 0 | 368.006 | nodes=1362687162

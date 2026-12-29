@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it as below."
+authors:
+  - family-names: Johnson
+    given-names: Jamar
+    orcid: "https://orcid.org/0009-0006-2122-6991"
+title: "Small extremal values and affine classification of S_h-sets in finite abelian groups"
+version: 1.0.0
+date-released: "2026-12-28"
+license: Apache-2.0
+repository-code: "https://github.com/alchemist2014/small-extremal-values-of-sh-sets"

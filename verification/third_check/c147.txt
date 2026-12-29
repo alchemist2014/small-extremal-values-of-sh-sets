@@ -1,0 +1,6 @@
+order 3: 2 elements, sets with {0,1}: 0  (149s)
+order 7: 6 elements, sets with {0,21}: 0  (286s)
+order 21: 12 elements, sets with {0,22}: 56  (423s)
+order 49: 42 elements, sets with {0,3}: 88  (560s)
+order 147: 84 elements, sets with {0,4}: 92  (699s)
+N=147 sets containing 0: 1512  ALL SETS: 24696

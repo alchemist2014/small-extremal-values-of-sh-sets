@@ -1,0 +1,105 @@
+\documentclass[11pt]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage{booktabs}
+\usepackage{hyperref}
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}{Lemma}
+\newtheorem{proposition}{Proposition}
+\newtheorem{definition}{Definition}
+\newtheorem{question}{Question}
+\theoremstyle{remark}
+\newtheorem{remark}{Remark}
+\title{Small extremal values and affine classification of $S_h$-sets in finite abelian groups}
+\author{Jamar Johnson\thanks{Independent Researcher, ORCID 0009-0006-2122-6991. Computations and drafting assisted by AI; see the disclosure section.}}
+\date{December 2026}
+\hypersetup{pdftitle={Small extremal values and affine classification of S\_h-sets in finite abelian groups},pdfauthor={Jamar Johnson}}
+\begin{document}
+\maketitle
+\begin{abstract}
+For integers $h\ge 1$ and $k\ge h$, an $S_h$-set of size $k$ in an abelian group $G$ is a $k$-subset whose $\binom{k}{h}$ sums of $h$ distinct elements are pairwise distinct. Following Goswami and Mistri, let $v_h(k)$ be the least order of a finite abelian group containing an $S_h$-set of size $k$. Complementation gives $v_h(k)=v_{k-h}(k)$ (Proposition~\ref{prop:compl}), so the classical $h\le2$ values give $v_3(4)=v_1(4)=4$, $v_3(5)=v_2(5)=11$ and $v_4(6)=v_2(6)=16$. The new values determined here are $v_3(6)=20$, $v_3(7)=v_4(7)=39$, $v_4(8)=76$, $v_4(9)=140$ and $v_4^{\mathrm{cyc}}(9)=147$. The value $140$ is attained only by $\mathbb{Z}_2\times\mathbb{Z}_2\times\mathbb{Z}_5\times\mathbb{Z}_7$. All minimising sets are classified up to affine equivalence: there is a single affine orbit at orders $20$, $39$, $76$ and $140$, and at order $147$ there are two orbits, both in the cyclic group $\mathbb{Z}_{147}$. Exhaustive enumeration over all abelian groups of the relevant orders gives the lower bounds; explicit witnesses give the upper bounds. The cyclic and unrestricted abelian minima differ at $(h,k)=(4,6)$ ($16$ vs $19$) and at $(4,9)$ ($140$ vs $147$), and agree at $(4,7)$ and $(4,8)$.
+\end{abstract}
+
+\section{Introduction}
+Let $G$ be an additive abelian group and $A=\{a_1,\dots,a_k\}\subseteq G$. For $h\ge 1$ write
+\[
+h^{\wedge}A=\{a_{i_1}+\cdots+a_{i_h}: i_1<\dots<i_h\}
+\]
+for the restricted $h$-fold sumset. $A$ is an \emph{$S_h$-set} if $|h^{\wedge}A|=\binom{k}{h}$; the terminology and the function $v_h(k)$, the least order of a finite abelian group containing an $S_h$-set of size $k$, are from Goswami and Mistri \cite{GM2026}.
+
+The cases $h=2$ are classical: $S_2$-sets are Sidon sets (in the restricted sense) and $v_2(k)$ was studied by Haanp\"a\"a, Huima and \"Osterg\aa{}rd \cite{HO2004} and by Haanp\"a\"a and \"Osterg\aa{}rd \cite{HO2007}, who determine $v_2(k)$ for $k\le15$ (the cyclic values $v_2^{\mathrm{cyc}}(k)$ for $k\le15$ were determined in \cite{HO2004}, as reported there): $v_2(4)=6$, $v_2(5)=11$, $v_2(6)=16$ (attained by $\mathbb{Z}_2^4$, $\mathbb{Z}_4^2$ and $\mathbb{Z}_2^2\times\mathbb{Z}_4$), $v_2(7)=24$ (attained by $\mathbb{Z}_2^3\times\mathbb{Z}_3$), and $v_2(k)<v_2^{\mathrm{cyc}}(k)$ only for $k\in\{6,7,9\}$ among $2\le k\le15$. For $h\ge3$ much less is known: Goswami and Mistri prove a lower bound for $v_h(k)$ and state that determining exact values remains open. The counting bound $\binom{k}{h}\le |G|$ gives $v_h(k)\ge\binom{k}{h}$; for $h=2$ equality holds only for $k=3$ and $k=4$.
+
+This note records exact small values obtained by exhaustive search, together with the classification of all minimising sets up to the affine group $\mathrm{Aff}(G)=\{x\mapsto ux+t\}$ (where $u$ is an automorphism). By complementation only $h\le k/2$ needs a separate search, and the new values start at $v_3(6)$: the cases $v_3(4)=v_1(4)$, $v_3(5)=v_2(5)$ and $v_4(6)=v_2(6)$ reduce to the $h\le2$ results just cited. The unrestricted abelian and cyclic minima differ at $(h,k)=(4,6)$ ($16$ vs $19$) and at $(4,9)$ ($140$ vs $147$), and agree at $(4,7)$ and $(4,8)$.
+
+\section{Definitions and notation}
+\begin{definition}
+$v_h(k)$ is the least order of a finite abelian group containing an $S_h$-set of size $k$; $v_h^{\mathrm{cyc}}(k)$ is the same restricted to cyclic groups.
+\end{definition}
+An affine map $x\mapsto ux+t$ ($u$ an automorphism, $t\in G$) sends $S_h$-sets to $S_h$-sets, so the affine group acts on the set of $S_h$-sets of a given group.
+
+\begin{proposition}[complementation]\label{prop:compl}
+Let $A$ be a $k$-subset of an abelian group $G$ and $0\le h\le k$. Then $A$ is an $S_h$-set if and only if $A$ is an $S_{k-h}$-set. Hence $v_h(k)=v_{k-h}(k)$; in particular $v_4(7)=v_3(7)=39$, $v_5(9)=v_4(9)=140$ and $v_4(6)=v_2(6)=16$.
+\end{proposition}
+\begin{proof}
+For $U\subseteq A$ with $|U|=h$ and complement $U^c$,
+$\sum_{u\in U}u=\sum_{a\in A}a-\sum_{u\in U^c}u$.
+As $U$ runs over the $h$-subsets, $U^c$ runs over the $(k-h)$-subsets, and $x\mapsto\sum_{a\in A}a-x$ is injective. So the $h$-sums are pairwise distinct exactly when the $(k-h)$-sums are.
+\end{proof}
+
+\section{Results}
+\begin{theorem}\label{thm:small}
+$v_3(4)=4$, $v_3(5)=11$, $v_3(6)=20$, $v_3(7)=39$; $v_4(6)=16$, $v_4(7)=39$, $v_4(8)=76$, $v_4(9)=140$; and $v_4^{\mathrm{cyc}}(9)=147$. Also $v_2(6)=v_4(6)=16$ with $v_2^{\mathrm{cyc}}(6)=v_4^{\mathrm{cyc}}(6)=19$.
+\end{theorem}
+\begin{theorem}\label{thm:orbits}
+Up to affine equivalence the minimising sets are: one orbit at order $20$ (size $40$ in $\mathbb{Z}_{20}$, group of order $160$, stabiliser of order $4$); one orbit at order $39$ (size $468$ in a group of order $936$, stabiliser of order $2$); one orbit at order $76$ (size $2736$, free); two orbits at order $147$ (both in $\mathbb{Z}_{147}$, each of size $12348$, free); one orbit at order $140$ (size $5040$ in a group of order $20160$, stabiliser of order $4$).
+\end{theorem}
+\begin{proposition}[witnesses]\label{prop:witness}
+\sloppy The following are $S_h$-sets: $\{0,1,2,3\}\subset\mathbb{Z}_4$ ($h=3$); $\{0,1,2,4,7\}\subset\mathbb{Z}_{11}$ ($h=3$); $\{0,1,2,4,7,13\}\subset\mathbb{Z}_{20}$ ($h=3$); $\{1,2,3,12,19,22,26\}\subset\mathbb{Z}_{39}$ ($h=3$); $\{1,8,9,10,\allowbreak 12,15,29,49\}\subset\mathbb{Z}_{76}$ ($h=4$); $\{1,6,18,29,40,58,83,87,91\}\subset\mathbb{Z}_{147}$ ($h=4$); and, in $\mathbb{Z}_7\times\mathbb{Z}_5\times\mathbb{Z}_2\times\mathbb{Z}_2$,
+\[
+\{(4,0,0,0),(0,1,0,0),(0,4,0,0),(5,0,1,0),(2,2,1,0),(2,3,1,0),(0,0,0,1),(1,0,0,1),(2,0,0,1)\}.
+\]
+\end{proposition}
+All sums are distinct in each case; the four-sum count is $70$ for the set in $\mathbb{Z}_{76}$ and $126$ for the last two sets. (Under the mixed-radix encoding of $\mathbb{Z}_7\times\mathbb{Z}_5\times\mathbb{Z}_2\times\mathbb{Z}_2$ the last set has indices $\{4,7,28,40,51,58,70,71,72\}$.)
+
+\section{Method}
+The lower bounds are exhaustive enumerations. The first search used a direct enumeration over all $k$-subsets (for $k=7$) and a backtracking search with incremental bitsets (for $k=8,9$), in which partial sets are pruned only when an $r$-sum collision for $r\le h$ has already occurred (such a collision persists in the final set). Translation lets one fix $0\in A$; the remaining elements are enumerated in increasing order. The pair-split searches fix the two smallest elements and recurse, giving a partition of the search space. All abelian groups of the orders in question were enumerated from the partitions of the prime exponents (classification theorem). Programs, solution lists and reproduction commands are at \url{https://github.com/alchemist2014/small-extremal-values-of-sh-sets}. The complete lists of minimising sets used in Theorem~\ref{thm:orbits} were produced by the first search: the list at order $140$ ($5040$ sets in $\mathbb{Z}_7\times\mathbb{Z}_5\times\mathbb{Z}_2\times\mathbb{Z}_2$) by search9\_ab\_pair.cpp and the list at order $147$ ($24{,}696$ sets in $\mathbb{Z}_{147}$) by search9\_pair.cpp; the second program ssearch2.c was used for existence checks only. The four lower bounds were re-checked by ssearch2.c, written from the definition and sharing no code or saved solution files with the first search; the coverage of that check is recorded in the file VERIFICATION.md of that repository.
+
+
+\section{Lower bounds by hand for $k=7$}
+The counting bound gives $v_3(7)\ge35$. All four orders $35,36,37,38$ are excluded without a search over $7$-subsets.
+\begin{theorem}
+There is no $S_3$-set of size $7$ in any abelian group of order $35$, $36$, $37$ or $38$.
+\end{theorem}
+\begin{proof}[$N=35$]
+If $A$ is a $7$-subset of $\mathbb{Z}_{35}$ with $35$ distinct triple sums, then $T=3^{\wedge}A=\mathbb{Z}_{35}$. Summing $k$-th powers of the elements of $T$ gives $\sum_T t^k\equiv0\pmod 7$ for $k=1,2,3$, while expanding in power sums of $A$ gives $\sum_T t=15S_1$, $\sum_T t^2=10S_2+5S_1^2$, $\sum_T t^3=2S_3+12S_1S_2+S_1^3$. Hence $S_1\equiv S_2\equiv S_3\equiv0\pmod 7$ and $e_1\equiv e_2\equiv e_3\equiv0\pmod7$ for the multiset of residues of $A$ mod $7$. Of the $1716$ multisets of size $7$ over $\mathbb{Z}_7$ only the all-equal ones and the complete residue system satisfy these congruences; all-equal would put $T$ in one residue class. Thus $A$ mod $7$ is a complete residue system, so by CRT $A=\{(x,f(x)):x\in\mathbb{Z}_7\}$ for some $f\colon\mathbb{Z}_7\to\mathbb{Z}_5$. For each $r$, exactly five triples sum to $r$ mod $7$, and their $f$-sums must be the five distinct residues mod $5$; none of the $5^7$ functions $f$ has this property.
+\end{proof}
+\begin{proof}[$N=36$]
+The abelian groups of order $36$ are $\mathbb{Z}_4\times\mathbb{Z}_9$, $\mathbb{Z}_4\times\mathbb{Z}_3\times\mathbb{Z}_3$, $\mathbb{Z}_2\times\mathbb{Z}_2\times\mathbb{Z}_9$ and $\mathbb{Z}_2\times\mathbb{Z}_2\times\mathbb{Z}_3\times\mathbb{Z}_3$; each has a quotient isomorphic to $\mathbb{Z}_4$ or to $\mathbb{Z}_2\times\mathbb{Z}_2$, and the quotient map is $9$-to-$1$. With $T=G\setminus\{r\}$ the $35$ triple sums have at most $9$ elements in each coset class, since each class holds $9$ elements of $G$. But for every $7$-element multiset over $\mathbb{Z}_4$, and likewise over $\mathbb{Z}_2\times\mathbb{Z}_2$, some class contains at least $10$ of the $35$ triple sums (a check over the $120$ multisets in each case). Contradiction.
+\end{proof}
+\begin{proof}[$N=38$]
+Here $T=\mathbb{Z}_{38}$ minus three elements. Mod $19$ the triple sums have class counts $(16\times2,3\times1)$ or $(17\times2,1,0)$. Of the $480{,}700$ multisets of size $7$ over $\mathbb{Z}_{19}$ exactly $456$ have one of these distributions; lifting each by a parity choice ($2^7$ lifts) gives no set with $35$ distinct triple sums.
+\end{proof}
+\begin{proof}[$N=37$]
+Here $T=\mathbb{Z}_{37}\setminus\{p,q\}$ and $\sum_T t^k=-(p^k+q^k)$ for $k\le7$. With $S_k$ the power sums of $A$, the identity
+\[ \sum_{|U|=3}\Bigl(\sum_{u\in U}u\Bigr)^k=[t^k/k!]\,\frac{P_1^3-3P_1P_2+2P_3}{6},\qquad P_m(t)=\sum_i e^{mta_i}=7+\sum_{j\ge1}\frac{m^jS_j}{j!}t^j, \]
+is triangular in $S_k$ with coefficient $c_k=(147-21(2^k+1)+2\cdot3^k)/6\not\equiv0\pmod{37}$. So each of the $666$ pairs $\{p,q\}$ determines $S_1,\dots,S_7$, hence the polynomial $\prod(x-a_i)$; in none of the $666$ cases does it split into seven distinct roots with $35$ distinct triple sums.
+\end{proof}
+
+\section{The order-140 construction and the cyclic value at $k=9$}
+In $\mathbb{Z}_7\times\mathbb{Z}_5\times\mathbb{Z}_2\times\mathbb{Z}_2$ the fibres of the minimiser over the four cosets of $\mathbb{Z}_7\times\mathbb{Z}_5$ have sizes $3,3,3,0$; the $126$ four-sums split over those cosets as $27,33,33,33$. Since each coset has $35$ elements, a necessary condition for any fibre distribution $(n_{00},n_{10},n_{01},n_{11})$ is that at most $35$ four-subsets have sum in a given coset; the observed distribution is one of $80$ of the $220$ compositions of $9$ satisfying this. For the cyclic group $\mathbb{Z}_{140}$ the quotient by $\mathbb{Z}_{35}$ is $\mathbb{Z}_4$, and the same pigeonhole condition holds for $72$ of the $220$ distributions; it does not by itself exclude $\mathbb{Z}_{140}$. Whether a sharper structural obstruction explains why $\mathbb{Z}_{140}$ has no $S_4$-set of size $9$ is open.
+
+\section{Open questions}
+\begin{question}
+For which pairs $(h,k)$ do the unrestricted abelian and cyclic minima differ? Among the computed values they differ at $(4,6)$ ($16$ vs $19$) and at $(4,9)$ ($140$ vs $147$) and agree at $(4,7)$ and $(4,8)$; for $h=2$ they differ at $k=6,7,9$ and agree at the other $k\le15$ \cite{HO2007}. In particular, is there a $k\ge10$ with $v_4(k)<v_4^{\mathrm{cyc}}(k)$?
+\end{question}
+It would be of interest to decide whether $v_3(7)=39$ and $v_4(8)=76$ can be proved without search (orders $35$--$38$ and $70$--$75$ are small enough for a case analysis), and to determine $v_4(10)$ (counting bound $\binom{10}{4}=210$).
+
+\section*{Use of AI tools}
+Two model families were used. DeepSeek V4.1 Flash, running inside the Hermes Agent, wrote the first two search programs (enum7.cpp, search8*.cpp, search9*.cpp and the second search ssearch2.c), the Python verification scripts and the first draft of this note; the second search is independent in code (written from the definition, no shared code or saved solution files) but not in model. Claude (Anthropic) wrote a third program that recounted the minimising sets in full at orders $39$, $76$, $140$ (the group $\mathbb{Z}_2^2\times\mathbb{Z}_5\times\mathbb{Z}_7$) and $147$ (the group $\mathbb{Z}_{147}$), with the same totals $468$, $2736$, $5040$ and $24696$. It also reviewed the draft and corrected errors in it. A separate Claude Code session supplied the first, independent count for $n=7$ ($N=35,36,37,38$: zero sets; $N=39$: $468$ sets), which enum7.cpp then reproduced. The hand proofs of Section~5 were drafted with the DeepSeek model and checked numerically by a separate Python script. All witnesses, counts and orbits were re-verified by a Python implementation written separately from the search programs. No external referee has reviewed this note.
+
+\begin{thebibliography}{9}
+\bibitem{GM2026} V. Goswami, R. K. Mistri, $S_h$-sets in abelian groups, arXiv:2609.12480 (2026).
+\bibitem{HO2004} H. Haanp\"a\"a, A. Huima, P. R. J. \"Osterg\aa{}rd, Sets in $\mathbb{Z}_n$ with distinct sums of pairs, Discrete Applied Mathematics 138 (2004) 99--106.
+\bibitem{HO2007} H. Haanp\"a\"a, P. R. J. \"Osterg\aa{}rd, Sets in abelian groups with distinct sums of pairs, Journal of Number Theory 123 (2007) 144--153.
+\end{thebibliography}
+\end{document}

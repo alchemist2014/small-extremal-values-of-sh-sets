@@ -1,0 +1,8 @@
+order 2: 3 elements, sets with {0,35}: 0  (270s)
+order 5: 4 elements, sets with {0,7}: 36  (533s)
+order 7: 6 elements, sets with {0,1}: 36  (813s)
+order 10: 12 elements, sets with {0,42}: 24  (1024s)
+order 14: 18 elements, sets with {0,36}: 28  (1233s)
+order 35: 24 elements, sets with {0,8}: 12  (1501s)
+order 70: 72 elements, sets with {0,43}: 16  (1713s)
+N=140 sets containing 0: 324  ALL SETS: 5040

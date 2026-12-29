@@ -1,0 +1,12 @@
+70 | Z2xZ5xZ7 | k=8 h=4 | count | 0 | 0.186 | nodes=1130067
+71 | Z71 | k=8 h=4 | count | 0 | 0.105 | nodes=677920
+72 | Z8xZ9 | k=8 h=4 | count | 0 | 0.408 | nodes=2425620
+72 | Z3xZ3xZ8 | k=8 h=4 | count | 0 | 0.433 | nodes=2632995
+72 | Z2xZ4xZ9 | k=8 h=4 | count | 0 | 0.452 | nodes=2911669
+72 | Z2xZ3xZ3xZ4 | k=8 h=4 | count | 0 | 0.546 | nodes=3220021
+72 | Z2xZ2xZ2xZ9 | k=8 h=4 | count | 0 | 0.377 | nodes=2567775
+72 | Z2xZ2xZ2xZ3xZ3 | k=8 h=4 | count | 0 | 0.353 | nodes=2185255
+73 | Z73 | k=8 h=4 | count | 0 | 0.135 | nodes=838788
+74 | Z2xZ37 | k=8 h=4 | count | 0 | 0.164 | nodes=1163453
+75 | Z3xZ25 | k=8 h=4 | count | 0 | 0.222 | nodes=1466640
+75 | Z3xZ5xZ5 | k=8 h=4 | count | 0 | 0.195 | nodes=1197348

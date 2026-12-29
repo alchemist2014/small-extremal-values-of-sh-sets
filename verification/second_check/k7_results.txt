@@ -1,0 +1,7 @@
+35 | Z5xZ7 | k=7 h=3 | count | 0 | 0.001 | nodes=9707
+36 | Z4xZ9 | k=7 h=3 | count | 0 | 0.002 | nodes=19114
+36 | Z3xZ3xZ4 | k=7 h=3 | count | 0 | 0.002 | nodes=23834
+36 | Z2xZ2xZ9 | k=7 h=3 | count | 0 | 0.001 | nodes=19615
+36 | Z2xZ2xZ3xZ3 | k=7 h=3 | count | 0 | 0.001 | nodes=16835
+37 | Z37 | k=7 h=3 | count | 0 | 0.001 | nodes=9284
+38 | Z2xZ19 | k=7 h=3 | count | 0 | 0.001 | nodes=14214

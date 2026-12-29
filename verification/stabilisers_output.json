@@ -1,0 +1,18 @@
+{
+ "sol76.txt": {
+  "sets": 288,
+  "trivial_stabiliser": 288
+ },
+ "sols147.txt": {
+  "sets": 1512,
+  "trivial_stabiliser": 1512
+ },
+ "sols140.txt": {
+  "sets": 324,
+  "trivial_stabiliser": 324
+ },
+ "sets_39.txt": {
+  "sets": 468,
+  "trivial_stabiliser": 468
+ }
+}

@@ -1,0 +1,33 @@
+{
+ "Z_39": {
+  "sets": 468,
+  "orbits": {
+   "468": 1
+  },
+  "n_orbits": 1,
+  "mult_unit": 24
+ },
+ "Z_76": {
+  "sets": 2736,
+  "orbits": {
+   "2736": 1
+  },
+  "n_orbits": 1,
+  "mult_unit": 36
+ },
+ "Z_147": {
+  "sets": 24696,
+  "orbits": {
+   "12348": 2
+  },
+  "n_orbits": 2,
+  "mult_unit": 84
+ },
+ "Z7xZ5xZ2xZ2": {
+  "sets": 5040,
+  "orbit_sizes": {
+   "5040": 1
+  },
+  "n_orbits": 1
+ }
+}
