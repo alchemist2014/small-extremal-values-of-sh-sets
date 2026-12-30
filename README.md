@@ -1,5 +1,7 @@
 # Small extremal values of S_h-sets in finite abelian groups
 
+Paper: https://alchemist2014.github.io/papers/small-extremal-values-of-sh-sets/ (DOI: https://doi.org/10.5281/zenodo.25736164)
+
 An S_h-set of size k in an abelian group is a k-element subset whose sums of h distinct elements are all different.
 v_h(k) is the least order of a finite abelian group that contains one (Goswami and Mistri, arXiv:2609.12480).
 
